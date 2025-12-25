@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Gala | Prom 2025</title>
+    <meta name="description"
+        content="Purchase your tickets for the 2025 Midnight Gala Prom. A night of elegance and memories.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Setup Background -->
+    <div class="fixed-bg"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Midnight Gala</a>
+            <nav class="nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#tickets" class="nav-link">Tickets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#tickets" class="btn btn-primary btn-sm">Buy Tickets</a>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="close-menu-btn"><i class="fas fa-times"></i></button>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#tickets" class="mobile-link">Tickets</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="eyebrow fade-in">Class of 2025</span>
+            <h1 class="hero-title fade-in-up">A Night Under the Stars</h1>
+            <p class="hero-subtitle fade-in-up delay-1">Join us for an unforgettable evening of elegance, dancing, and
+                memories.</p>
+            <div class="hero-details fade-in-up delay-2">
+                <div class="detail-item">
+                    <i class="far fa-calendar"></i>
+                    <span>May 24, 2025</span>
+                </div>
+                <div class="detail-item">
+                    <i class="far fa-clock"></i>
+                    <span>7:00 PM - 11:00 PM</span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>The Grand Ballroom</span>
+                </div>
+            </div>
+            <div class="hero-actions fade-in-up delay-3">
+                <a href="#tickets" class="btn btn-primary btn-lg">Reserve Your Spot</a>
+                <a href="#about" class="btn btn-outline btn-lg">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Event</h2>
+                <div class="separator"></div>
+                <p>Prepare for a magical evening featuring a live DJ, gourmet dining, photo booths, and the crowning of
+                    the Prom King & Queen.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-music"></i>
+                    <h3>Live Entertainment</h3>
+                    <p>Dance the night away with top DJs and live performances.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Gourmet Dining</h3>
+                    <p>Enjoy a 3-course sit-down dinner and unlimited refreshments.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-camera"></i>
+                    <h3>Capture the Moment</h3>
+                    <p>Professional photography and themed photo booths available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="tickets" class="section tickets">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get Your Tickets</h2>
+                <div class="separator"></div>
+                <p>Choose your package. Prices increase after April 30th.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Standard Ticket -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Standard</h3>
+                        <div class="price">$75</div>
+                        <p class="sub-text">Per Person</p>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Entry to Prom</li>
+                        <li><i class="fas fa-check"></i> Dinner Buffet</li>
+                        <li><i class="fas fa-check"></i> Unlimited Soft Drinks</li>
+                        <li><i class="fas fa-check"></i> Photo Booth Access</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openCheckout('Standard', 75)">Select Ticket</button>
+                </div>
+
+                <!-- Couple Ticket (Recommended) -->
+                <div class="pricing-card featured">
+                    <div class="badge">Best Value</div>
+                    <div class="card-header">
+                        <h3>Couples</h3>
+                        <div class="price">$140</div>
+                        <p class="sub-text">For Two People</p>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Entry for Two</li>
+                        <li><i class="fas fa-check"></i> Dinner Buffet for Two</li>
+                        <li><i class="fas fa-check"></i> Reserved Seating</li>
+                        <li><i class="fas fa-check"></i> 2x Photo Prints</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openCheckout('Couples', 140)">Select Ticket</button>
+                </div>
+
+                <!-- VIP Ticket -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>VIP Group</h3>
+                        <div class="price">$600</div>
+                        <p class="sub-text">Table of 10</p>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Entry for Ten</li>
+                        <li><i class="fas fa-check"></i> Private Table</li>
+                        <li><i class="fas fa-check"></i> Fast Track Entry</li>
+                        <li><i class="fas fa-check"></i> Premium Gift Bags</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openCheckout('VIP Group', 600)">Select Ticket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Midnight Gala</div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/caimommam.cmm668?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/@muic_caimommam?si=Ntg5HMC-8OaxBlC9" target="_blank"
+                        rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                    <a href="https://twitter.com/CityHighProm" target="_blank" rel="noopener noreferrer"><i
+                            class="fab fa-twitter"></i></a>
+                </div>
+                <p>&copy; 2025 Caimommam Class Committee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeCheckout()"><i class="fas fa-times"></i></button>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Complete Purchase</h2>
+                    <p>Securing your spot for <span class="highlight">Midnight Gala</span></p>
+                </div>
+
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span id="ticketTypeDisplay">Standard Ticket</span>
+                        <span id="ticketPriceDisplay">$75.00</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span id="totalPriceDisplay">$75.00</span>
+                    </div>
+                </div>
+
+                <form id="checkoutForm" class="checkout-form">
+                    <div class="form-group">
+                        <label>Student Information</label>
+                        <div class="input-row">
+                            <input type="text" placeholder="First Name" required>
+                            <input type="text" placeholder="Last Name" required>
+                        </div>
+                        <input type="text" placeholder="Student ID" required>
+                        <input type="email" placeholder="School Email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Payment Method: PromptPay QR</label>
+                        <div class="qr-container">
+                            <img src="assets/qr_placeholder.jpg" alt="Scan to Pay" class="qr-code">
+                            <p class="qr-instruction">Scan to pay <span id="qrAmountDisplay" class="highlight"></span>
+                            </p>
+                            <p class="bank-details">Account Name: City High Prom Committee</p>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Payment Verification</label>
+                        <div class="input-row">
+                            <div class="input-wrapper">
+                                <label class="sub-label">Time of Transfer</label>
+                                <input type="time" required class="time-input">
+                            </div>
+                            <div class="input-wrapper">
+                                <label class="sub-label">Last 4 Digits (Ref/Trans. No.)</label>
+                                <input type="text" placeholder="e.g. 1234" maxlength="4" pattern="\d{4}"
+                                    title="Please enter the last 4 digits" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Upload Transfer Slip</label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="transferSlip" accept="image/*" required>
+                            <div class="file-upload-visual">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Click to upload slip</span>
+                                <span class="file-name" id="fileName">No file chosen</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Submit Payment Slip
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal-overlay">
+        <div class="modal-container success-container">
+            <div class="success-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2>You're Going to Prom!</h2>
+            <p>Your tickets have been sent to your email.</p>
+            <button class="btn btn-primary" onclick="closeSuccess()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
